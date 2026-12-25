@@ -3,7 +3,6 @@
 Module : Statistiques et Optimisation pour Machine Learning
 Universite Ibn Tofail
 Etudiant : Mohamed Laaribi
-Encadrant : [a completer]
 Date limite : 31 decembre 2026
 
 ## Objet
